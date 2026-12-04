@@ -1203,7 +1203,7 @@ hu (root 客户端)   sha256 c0ddeddf585b00c3fd2e9afa6aae70032fcbcb5b05e2d4a7b35
 trace_dump         sha256 dccecf10f066debcab3d5414ddab277f4fe22a4cf21a35244e6a1764a65aef6f
 su (NOH 通道脚本)  sha256 ee10f3ba7a4011c783bbb741005ad25c7cc08b7f825a176b6a8b114802cd1433
 autoroot.ps1       sha256 ffeeff468b6d4823cbf2d241b85a60b01514414f102d25850fd6a60d2adf8341
-设备存档：NOH-Probe/backup/FINAL_20261202_2022/（8.8 MB，含 bin/scripts/tools/evidence/refs + SHA256SUMS.txt）
+设备存档：NOH-Probe/backup/最终归档包/（8.8 MB，含 bin/scripts/tools/evidence/refs + SHA256SUMS.txt）
 ```
 
 ### 29.3 能力矩阵（全部实测）
@@ -1251,7 +1251,7 @@ total_time_s: min=161 median=168 max=560   （开机→Magisk su 可用）
 | 路径 | 内容 |
 |---|---|
 | HANDOFF.md（本文件） | 全程记录 §0–§29 |
-| NOH-Probe/backup/FINAL_20261202_2022/ | **最终交付包**（bin/scripts/tools/evidence/refs + SHA256SUMS） |
+| NOH-Probe/backup/最终归档包/ | **最终交付包**（bin/scripts/tools/evidence/refs + SHA256SUMS） |
 | IonStack-HW/ | 移植工程源码（WLZ target + NOH 适配 + §27 PTY_RELAY 补丁） |
 | IonStack-HW/build/WLZ-AN00/bin/cve-2026-43499 | 最终 exploit 构建（= 包内 bin/cve.so） |
 | tools/ | sym.py（ground truth 符号）、autoroot_stats.py、guard.sh、magisk_chain.sh、magisk_setup_patched.sh（EBG 版）、noh_ns_test.sh、check_hardening.py、harden_regress.py |
@@ -1278,20 +1278,20 @@ total_time_s: min=161 median=168 max=560   （开机→Magisk su 可用）
 ### 29.8 归档动作（本轮）
 - 删除测试模块 `/data/adb/modules/noh_overlay_test`、`testmod` 及 modules_update 残留
 - 清理 /data/local/tmp 测试脚本/日志/旧全量备份（保留工具链与 curated 备份 722KB）
-- 固化最终交付包 NOH-Probe/backup/FINAL_20261202_2022/ + SHA256SUMS.txt
+- 固化最终交付包 NOH-Probe/backup/最终归档包/ + SHA256SUMS.txt
 - 设备当前状态：uptime 1612s、Magisk 31.1 运行中、magiskd 13093、hu pty relay 在线、kptr_restrict=0
 
 ### 29.9 归档完整性（2026-12-02 20:31 补全）
 - **源码可重建性**：IonStack-HW 的 NOH 改动已提交（commit `0e39dcb`，15 files +1370/−188），
   并以 `source/IonStack-HW-NOH-port.patch` + `git_head.txt` + `diff_stat.txt` 入包
-- **交付包扩展**：`NOH-Probe/backup/FINAL_20261202_2022/` = 307 files / 43.8 MB
+- **交付包扩展**：`NOH-Probe/backup/最终归档包/` = 307 files / 43.8 MB
   - `bin/` 产物与设备工具；`scripts/` 闭环脚本；`tools/` 分析工具；`evidence/` 实测日志
   - `refs/` 参考包（lio-port 完整含 Magisk-31.1.apk+payload、ebg、5 个 upstream commit diff、
     Image.nm.txt 固件符号、kallsyms_full.txt 240,795 符号、iomem、target.conf）
   - `source/` 源码 patch；`root_tooling/` 工作区研究脚本（.ps1/.c/.h/.sh 文本）
   - `README.txt` / `REFS.txt` / `SHA256SUMS.txt`（306 项哈希，全量校验通过）
-- **单文件归档**：`NOH-Probe/backup/FINAL_20261202_2022.7z`（15.2 MB，LZMA2；含 307 files）
-  + `FINAL_20261202_2022.7z.sha256`
+- **单文件归档**：`NOH-Probe/backup/最终归档包.7z`（15.2 MB，LZMA2；含 307 files）
+  + `最终归档包.7z.sha256`
 - **未归档项（说明）**：NOH-firmware 的 Image.elf/raw（158 MB，可从固件重新提取）、
   Android NDK 工具链（标准环境）、设备内历史 cve*.so 旧构建与早期 exe 探针（可重编）。
 
@@ -1306,7 +1306,7 @@ total_time_s: min=161 median=168 max=560   （开机→Magisk su 可用）
 - 新增 `usage.md`（工作区根 + 归档根）：面向使用者的完整教程
   - 快速开始 3 步、日常 root 命令/pty 交互、Magisk 管理器/模块/授权、高级技巧
     （符号表/iomem/守卫/长稳/统计）、FAQ 10 问、安全边界、文件地图、命令速查、卸载清理
-  - 归档更新：`FINAL_20261202_2022/` 现 309 files；7z 重新打包
+  - 归档更新：`最终归档包/` 现 309 files；7z 重新打包
 
 ---
 

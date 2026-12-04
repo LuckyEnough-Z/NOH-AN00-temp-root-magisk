@@ -56,7 +56,7 @@ magisk.db / 模块 / 授权策略会保留，watcher 每次开机重装 Magisk �
 | 权限 | 无需解锁 bootloader、无需 root、无需安装 App |
 | 资料 | 工作区（base）含 `autoroot.ps1`、`noh-recover.ps1`、`IonStack-HW\build\...\cve-2026-43499`、`NOH-Probe\` |
 
-> 若把项目拷到新电脑：解压 `NOH-Probe\backup\FINAL_20261202_2022.7z`，按包内 README 恢复；
+> 若把项目拷到新电脑：解压 `NOH-Probe\backup\最终归档包.7z`，按包内 README 恢复；
 > 只需把脚本里 `$adb` 路径改成你机器上的 adb.exe（或加进 PATH）。
 
 ---
@@ -356,8 +356,8 @@ schtasks /Create /SC ONLOGON /TN NOH-AutoRoot /F /TR "powershell -NoProfile -Exe
 | `IonStack-HW\` | exploit 源码（含 NOH 适配，commit `0e39dcb`） |
 | `IonStack-HW\build\WLZ-AN00\bin\cve-2026-43499` | exploit 构建（= 归档 bin/cve.so） |
 | `tools\` | sym.py / autoroot_stats.py / guard.sh / magisk_chain.sh / magisk_setup_patched.sh |
-| `NOH-Probe\backup\FINAL_20261202_2022\` | **最终归档**（bin/scripts/tools/evidence/refs/source） |
-| `NOH-Probe\backup\FINAL_20261202_2022.7z` | 单文件归档（15.2MB，含全部 308 files） |
+| `NOH-Probe\backup\最终归档包\` | **最终归档**（bin/scripts/tools/evidence/refs/source） |
+| `NOH-Probe\backup\最终归档包.7z` | 单文件归档（15.2MB，含全部 308 files） |
 | `NOH-Probe\logs\` | autoroot / 长稳 / pty / 守卫 / extras / Magisk / Zygisk 等证据日志 |
 | `NOH-Probe\dumps\` | kallsyms_full.txt（240,795 符号）、iomem、meta/analysis |
 | `NOH-Probe\lio-port\` / `NOH-Probe\ebg\` | LIO / EBG 参考移植包（Magisk live 安装蓝本） |
@@ -446,8 +446,8 @@ adb shell ls /debug_ramdisk/magisk 2>&1   # 应为不存在（或重启后）
 |---|---|
 | exploit | `cve.so` sha256 `2c6a04cf7030cca586b9f97284780a1e7f8b3456f8d240c3f0ce94ecfddc1573` |
 | 源码 | IonStack-HW commit `0e39dcb`（+ `source/IonStack-HW-NOH-port.patch`） |
-| 最终归档 | `NOH-Probe\backup\FINAL_20261202_2022\`（308 files / ~43.8MB） |
-| 单文件包 | `NOH-Probe\backup\FINAL_20261202_2022.7z`（15.2MB，sha256 `8f272326b0955528164a7ad0d75b34322ee05735005c06abf4bf6a7166617549`） |
+| 本地归档 | `NOH-Probe\backup\最终归档包\`（本地保留，不随公开仓库分发） |
+| 单文件包 | `NOH-Probe\backup\最终归档包.7z`（本地保留，不随公开仓库分发） |
 | 支持库 | Magisk 31.1（`refs/lio-port/bin/Magisk-31.1.apk` + payload） |
 | 技术记录 | `HANDOFF.md`（§29 最终交付状态） |
 

@@ -1,0 +1,29 @@
+# build outputs / toolchains
+build/
+*.o
+*.so
+*.exe
+.zigcache/
+.tmpbuild/
+
+# device dumps / firmware (never publish: vendor data / personal data)
+NOH-firmware/Image.*
+NOH-Probe/dumps/
+NOH-Probe/logs/
+NOH-Probe/backup/
+NOH-Probe/lio-port/
+NOH-Probe/ebg/
+NOH-Probe/m60p/
+NOH-Probe/mate60/
+NOH-Probe/tools/
+LIO-clean/
+mate40research/
+ndk/
+ndkdl/
+kirin9000-kernel/
+*.apk
+*.zip
+*.7z
+
+# local paths / personal
+*root_tooling*

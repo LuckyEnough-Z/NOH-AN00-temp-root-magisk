@@ -1,0 +1,26 @@
+NOH-AN00 临时 Root + Magisk + LSPosed 等价栈
+Copyright 2026 LuckyEnough-Z
+
+This product includes software developed by third parties:
+
+1) IonStack-HW (bundled under IonStack-HW/)
+   Copyright 2026 qwe28256 (https://github.com/qwe28256)
+   Licensed under the Apache License, Version 2.0.
+   See IonStack-HW/LICENSE and IonStack-HW/NOTICE for the full attribution chain.
+   File-level modifications made by this project are documented in
+   patches/IonStack-HW-NOH-port.patch.
+
+Referenced by this project but NOT bundled or redistributed
+(users must obtain them from their official sources, subject to their own licenses):
+
+- LIO-AL00-Proot (https://github.com/djakh564/LIO-AL00-Proot)  — Magisk live-install blue-print
+- IonStack-EBG (https://github.com/WM-BT/IonStack-EBG)          — Zygisk Next recipe / notes
+- Magisk (https://github.com/topjohnwu/Magisk)                   — GPL-3.0
+- Zygisk Next (https://github.com/Dr-TSNG/ZygiskNext)            — GPL-3.0
+- Vector (https://github.com/JingMatrix/Vector)                  — GPL-3.0
+- NeoZygisk (https://github.com/JingMatrix/NeoZygisk)            — GPL-3.0
+- LSPlant (https://github.com/JingMatrix/LSPlant)                — LGPL-3.0
+
+Device firmware, kernel images, runtime kallsyms dumps and vendor symbol
+tables are NOT distributed by this repository. Users are expected to obtain
+their own firmware and generate symbol data themselves for their own devices.

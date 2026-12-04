@@ -1,0 +1,13 @@
+# A1 ptrace gate test 2026-12-02 20:54:27
+=== ptrace_seize_test (stage A1, fixed) ===
+uid=0 euid=0 context=u:object_r:property_info:s0
+yama_ptrace_scope=absent
+seize_child_rc=0 errno=0(Success)
+detach_child_rc=0 errno=0(Success)
+baseline_child_cleaned
+seize_init_rc=0 errno=0(Success)
+detach_init_rc=-1 errno=3(No such process)
+zygote_pid=13123
+seize_zygote_rc=0 errno=0(Success)
+detach_zygote_rc=-1 errno=3(No such process)
+=== done ===

@@ -1,0 +1,8 @@
+12-02 21:11:27.921  9857 11757 D VectorZygiskBridge: onTransact: action=GET_BINDER, callerUid=1000
+12-02 21:11:27.960 31000 31000 V VectorDeopter: Skipping deopt for android.app.Instrumentation#newApplication: android.app.Instrumentation.newApplication [class java.lang.ClassLoader, class android.content.Context]
+12-02 21:11:27.961 31000 31000 V VectorDeopter: Skipping deopt for android.app.LoadedApk#makeApplicationInner: android.app.LoadedApk.makeApplicationInner [boolean, class android.app.Instrumentation, boolean]
+12-02 21:11:27.961 31000 31000 V VectorDeopter: Skipping deopt for android.app.LoadedApk#makeApplicationInner: android.app.LoadedApk.makeApplicationInner [boolean, class android.app.Instrumentation]
+12-02 21:11:27.963 31000 31000 V Vector  : Loading Vector/Xposed for com.android.settings (UID: 1000)
+12-02 21:11:27.975 31000 31000 V VectorLegacyBridge: Loading legacy module com.omarea.vtools from /data/app/~~HAvAOVkn7FfXEUVTKsBlYQ==/com.omarea.vtools-hD6q--knQ6nmpZ3IR0FLqw==/base.apk
+12-02 21:11:27.993 31000 31000 V VectorLegacyBridge:   Loading class com.omarea.xposed.XposedInterface
+12-02 21:11:48.876  9857  9976 D VectorZygiskBridge: onTransact: action=GET_BINDER, callerUid=1001

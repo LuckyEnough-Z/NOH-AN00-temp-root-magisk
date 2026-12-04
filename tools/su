@@ -1,0 +1,14 @@
+#!/system/bin/sh
+# NOH root file-channel wrapper: su -c '<cmd>' -> root_cmd -> runner -> root_out
+if [ "$1" = "-c" ]; then shift; fi
+if [ $# -eq 0 ]; then set -- /system/bin/sh; fi
+cmd="$*"
+rm -f /data/local/tmp/root_done /data/local/tmp/root_out /data/local/tmp/root_cmd
+printf '%s' "$cmd" > /data/local/tmp/root_cmd
+n=0
+while [ $n -lt 150 ]; do
+  if [ -f /data/local/tmp/root_done ]; then break; fi
+  sleep 0.1
+  n=$((n+1))
+done
+cat /data/local/tmp/root_out 2>/dev/null

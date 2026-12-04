@@ -1,0 +1,16 @@
+# A2 zygote restart test 2026-12-02 20:57:19
+=== A2 aftermath ===
+3667.08 25440.17
+1
+pids: 13093 31180 31181 31182 31297
+13093 Ss    magiskd
+31180 S     zygote64
+31181 S     zygote
+31182 S<    zygote64
+31297 S<L   system_server
+31903 S     webview_zygote
+=== channels ===
+hu=0
+file=0
+magisk=0
+=== UI ===
